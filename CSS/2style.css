@@ -1,0 +1,22 @@
+/*#box{
+    background-color: #00ff00;
+}*/
+h1 {
+    color:cadetblue;
+}
+
+h2 {
+    color:rgb(255, 00, 00);
+}
+
+h3 {
+    color:rgb(13, 119, 212);
+}
+
+*{
+    background-color:chartreuse;
+}
+
+button {
+    color:green;
+}

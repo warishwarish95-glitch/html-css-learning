@@ -1,0 +1,20 @@
+h3 {
+    color: yellowgreen;
+}
+
+p {
+    color:brown;
+}
+
+button {
+    color:burlywood;
+    background-color: chocolate;
+}
+
+body {
+    /*background-color:rgb(255,230,0);*/
+    /*background-color: #ffff00;*/
+    /*background-color: #2ebb07;*/
+    background-color: rgb(122, 113, 113);
+
+}

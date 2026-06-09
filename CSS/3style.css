@@ -1,0 +1,26 @@
+p1 {
+    text-align: right;
+    text-decoration: underline;
+
+}
+
+h1 {
+    text-align: center;
+    text-decoration: yellow line-through;
+}
+
+a {
+    text-decoration: none;
+}
+
+#h2 {
+    font-size: medium;
+}
+
+#h3 {
+    font-weight: bold;
+}
+
+#p1 {
+    font-family: cursive;
+}
